@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#000000"
+    android:padding="16dp">
+
+    <!-- Màn hình hiển thị -->
+    <TextView
+        android:id="@+id/txtDisplay"
+        android:layout_width="match_parent"
+        android:layout_height="150dp"
+        android:text="0"
+        android:textSize="60sp"
+        android:textColor="#FFFFFF"
+        android:gravity="right|bottom"
+        android:padding="10dp"/>
+
+    <!-- Bàn phím -->
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="4"
+        android:rowCount="5"
+        android:layout_marginTop="10dp">
+
+        <!-- Hàng 1 -->
+        <Button
+            android:id="@+id/btnAC"
+            style="@style/btnGray"
+            android:text="AC"/>
+
+        <Button
+            android:id="@+id/btnPlusMinus"
+            style="@style/btnGray"
+            android:text="+/-"/>
+
+        <Button
+            android:id="@+id/btnPercent"
+            style="@style/btnGray"
+            android:text="%"/>
+
+        <Button
+            android:id="@+id/btnDiv"
+            style="@style/btnOrange"
+            android:text="÷"/>
+
+        <!-- Hàng 2 -->
+        <Button android:id="@+id/btn7" style="@style/btnDark" android:text="7"/>
+        <Button android:id="@+id/btn8" style="@style/btnDark" android:text="8"/>
+        <Button android:id="@+id/btn9" style="@style/btnDark" android:text="9"/>
+        <Button android:id="@+id/btnMul" style="@style/btnOrange" android:text="×"/>
+
+        <!-- Hàng 3 -->
+        <Button android:id="@+id/btn4" style="@style/btnDark" android:text="4"/>
+        <Button android:id="@+id/btn5" style="@style/btnDark" android:text="5"/>
+        <Button android:id="@+id/btn6" style="@style/btnDark" android:text="6"/>
+        <Button android:id="@+id/btnSub" style="@style/btnOrange" android:text="-"/>
+
+        <!-- Hàng 4 -->
+        <Button android:id="@+id/btn1" style="@style/btnDark" android:text="1"/>
+        <Button android:id="@+id/btn2" style="@style/btnDark" android:text="2"/>
+        <Button android:id="@+id/btn3" style="@style/btnDark" android:text="3"/>
+        <Button android:id="@+id/btnAdd" style="@style/btnOrange" android:text="+"/>
+
+        <!-- Hàng 5 -->
+        <Button
+            android:id="@+id/btn0"
+            style="@style/btnDark"
+            android:text="0"
+            android:layout_columnSpan="2"/>
+
+        <Button
+            android:id="@+id/btnDot"
+            style="@style/btnDark"
+            android:text="."/>
+
+        <Button
+            android:id="@+id/btnEqual"
+            style="@style/btnOrange"
+            android:text="="/>
+
+    </GridLayout>
+
+</LinearLayout>
